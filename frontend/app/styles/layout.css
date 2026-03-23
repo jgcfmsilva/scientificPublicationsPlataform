@@ -1,0 +1,116 @@
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  background: var(--primary);
+  color: var(--primary-contrast);
+  padding: 0.5rem 0 0 0;
+  box-shadow: 0 2px 8px var(--shadow-color);
+  position: relative;
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 64px;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo-icon {
+  font-size: 2.2rem;
+  color: var(--primary-contrast);
+  margin-right: 0.5rem;
+}
+
+.title-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 1.7rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  line-height: 1.1;
+  color: var(--primary-contrast);
+}
+
+.app-title a {
+  color: var(--primary-contrast);
+  text-decoration: none;
+  transition: color 0.2s;
+  font-family: "Inter", "Roboto", Arial, sans-serif;
+}
+
+.app-title a:hover {
+  color: color-mix(in srgb, var(--primary-contrast) 80%, transparent);
+  text-decoration: none;
+}
+
+.main-nav {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-link {
+  color: color-mix(in srgb, var(--primary-contrast) 80%, transparent);
+  text-decoration: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: background 0.2s, color 0.2s;
+  position: relative;
+}
+
+.nav-link:hover {
+  background: color-mix(in srgb, var(--primary-contrast) 12%, transparent);
+  color: var(--primary-contrast);
+}
+
+.nav-link-active,
+.router-link-active {
+  background: var(--surface);
+  color: var(--primary) !important;
+  box-shadow: 0 2px 8px var(--shadow-color);
+}
+
+.header-divider {
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--primary-contrast) 60%, transparent) 0%, var(--primary) 100%);
+  opacity: 0.15;
+  margin-top: 2px;
+  border-radius: 0 0 8px 8px;
+}
+
+.app-main {
+  flex: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.app-footer {
+  background: var(--surface-2);
+  padding: 20px;
+  text-align: center;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+}

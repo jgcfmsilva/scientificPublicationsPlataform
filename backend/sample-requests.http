@@ -1,0 +1,27 @@
+### Get All Users
+GET http://localhost:8080/dae_project/api/users
+Accept: application/json
+
+### Register A New User
+POST http://localhost:8080/dae_project/api/auth/register
+Content-Type: application/json
+
+{
+  "username": "joaopedro",
+  "name": "João Pedro",
+  "email": "joaopedro@empresa.pt",
+  "password": "joaopedro123"
+}
+
+### Login
+POST http://localhost:8080/dae_project/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "joaopedro",
+  "password": "joaopedro123"
+}
+
+### Validate Token
+GET http://localhost:8080/dae_project/api/auth/validate
+Authorization: Bearer <INSERT_YOUR_TOKEN_HERE>

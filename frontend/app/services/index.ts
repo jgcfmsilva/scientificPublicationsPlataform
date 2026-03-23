@@ -1,0 +1,11 @@
+export { authService } from "./auth/auth.service";
+export { usersService } from "./users/users.service";
+export { publicationsService } from "./publications/publications.service";
+export { tagsService } from "./tags/tags.service";
+export { ratingsService } from "./publications/ratings.service";
+export { commentsService } from "./publications/comments.service";
+export { historyService } from "./history/history.service";
+export { aiService } from "./ai/ai.service";
+export { processesService } from "./processes/processes.service";
+export { scientificAreasService } from "./scientific-areas/scientific-areas.service";
+export { changeLogService } from "./changelog/changelog.service";
